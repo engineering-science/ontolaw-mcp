@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="360" viewBox="0 0 1220 360" role="img" aria-labelledby="title">
+  <title id="title">Stay in the chat you already use. Operational decision and playbook. The next step names an owner and a stop. Trust: Google sign-in, OAuth 2.1, PKCE (S256). Secret stays on the server. Connects only to https://legalarbitrage.win/mcp.</title>
+  <rect width="1220" height="360" rx="24" fill="#07110E"/>
+  <rect x="1.5" y="1.5" width="1217" height="357" rx="22.5" fill="none" stroke="#294138" stroke-width="1.5"/>
+  <g fill="none" stroke="#3DCAA0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M308 180h8"/>
+    <path d="M312 176l6 4-6 4"/>
+    <path d="M606 180h8"/>
+    <path d="M610 176l6 4-6 4"/>
+    <path d="M904 180h8"/>
+    <path d="M908 176l6 4-6 4"/>
+  </g>
+  <g>
+    <rect x="24" y="32" width="278" height="296" rx="16" fill="#0C1914" stroke="#294138"/>
+    <rect x="322" y="32" width="278" height="296" rx="16" fill="#0C1914" stroke="#294138"/>
+    <rect x="620" y="32" width="278" height="296" rx="16" fill="#0C1914" stroke="#294138"/>
+    <rect x="918" y="32" width="278" height="296" rx="16" fill="#0C1914" stroke="#3DCAA0"/>
+  </g>
+  <g fill="#3DCAA0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">
+    <text x="163" y="78" text-anchor="middle">01</text>
+    <text x="461" y="78" text-anchor="middle">02</text>
+    <text x="759" y="78" text-anchor="middle">03</text>
+    <text x="1057" y="78" text-anchor="middle">04</text>
+  </g>
+  <g fill="#F3F6F2" font-family="Segoe UI, sans-serif" font-size="22" font-weight="600">
+    <text x="163" y="168" text-anchor="middle">Stay in the chat</text>
+    <text x="163" y="200" text-anchor="middle">you already use</text>
+  </g>
+  <g fill="#F3F6F2" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">
+    <text x="461" y="168" text-anchor="middle">Operational decision</text>
+    <text x="461" y="196" text-anchor="middle">and playbook</text>
+    <text x="759" y="156" text-anchor="middle">The next step</text>
+    <text x="759" y="184" text-anchor="middle">names an owner</text>
+    <text x="759" y="212" text-anchor="middle">and a stop</text>
+  </g>
+  <g fill="#F3F6F2" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600">
+    <text x="1057" y="122" text-anchor="middle">Trust</text>
+    <text x="1057" y="150" text-anchor="middle">Google sign-in</text>
+    <text x="1057" y="174" text-anchor="middle">OAuth 2.1, PKCE (S256)</text>
+    <text x="1057" y="206" text-anchor="middle">Secret stays on the server</text>
+    <text x="1057" y="234" text-anchor="middle">Connects only to</text>
+    <text x="1057" y="258" text-anchor="middle" font-size="13">https://legalarbitrage.win/mcp</text>
+  </g>
+</svg>

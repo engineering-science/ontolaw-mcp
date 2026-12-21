@@ -1,0 +1,50 @@
+{
+  "name": "@engineering-science/ontolaw",
+  "version": "0.1.2",
+  "description": "Institutional cross-border legal and regulatory decision intelligence for MCP clients.",
+  "author": "Ontolaw <contact@legalarbitrage.win>",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ontolaw-mcp": "server.mjs"
+  },
+  "files": [
+    "pkce.mjs",
+    "server.mjs",
+    "README.md",
+    "LICENSE",
+    "user-path.svg"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ontolaw",
+    "legal",
+    "compliance",
+    "cross-border",
+    "tax-treaty",
+    "regulatory-intelligence",
+    "legal-engineering",
+    "ontology",
+    "legal-decision",
+    "law"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://legalarbitrage.win",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zereo0317/ontolaw-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zereo0317/ontolaw-mcp/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}
