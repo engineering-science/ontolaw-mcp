@@ -1,6 +1,6 @@
 # Ontolaw MCP
 
-**Compare 2–12 jurisdictions at once, inside the chat you already use, and walk away with a cross-border decision you can act on.**
+**Compare 2 to 12 jurisdictions at once, inside the chat you already use, and walk away with a cross-border decision you can act on.**
 
 Ask in plain language in **ChatGPT, Claude, Cursor, VS Code, Claude Code, or Codex CLI**. Ontolaw lines up official statutes, tax treaties, licensing paths, and filing duties side by side and returns:
 
@@ -162,7 +162,7 @@ Implements the current MCP specification, revision **2026-07-28**: per-request p
 ## Links
 
 - Site: [legalarbitrage.win](https://legalarbitrage.win)
-- Founder: [zereo.me](https://zereo.me)
+- Founder: [Zereo Wu](https://zereo.me/)
 - Plans: [legalarbitrage.win/billing](https://legalarbitrage.win/billing)
 - Terms: [legalarbitrage.win/legal/terms](https://legalarbitrage.win/legal/terms)
 - Privacy: [legalarbitrage.win/legal/privacy](https://legalarbitrage.win/legal/privacy)
